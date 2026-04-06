@@ -64,28 +64,28 @@ export default function LandingPage() {
           handle: "@operations",
           testimonial: "The best local development experience we've had.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-business-woman-looking-up-copy-space_1262-3088.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-business-woman-looking-up-copy-space_1262-3088.jpg?_wi=1",
         },
         {
           name: "Jane Smith",
           handle: "@finance",
           testimonial: "Significantly reduced our billing overhead.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/elder-business-woman-working-smartphone-laptop_23-2148661238.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/elder-business-woman-working-smartphone-laptop_23-2148661238.jpg?_wi=1",
         },
         {
           name: "Robert Brown",
           handle: "@techlead",
           testimonial: "Incredible turnaround on our custom CRM implementation.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/futuristic-time-machine_23-2151599426.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/futuristic-time-machine_23-2151599426.jpg?_wi=1",
         },
         {
           name: "Alice Green",
           handle: "@director",
           testimonial: "Their AI agents have transformed our support desk efficiency.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/executive-business-woman-office_1303-16020.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/executive-business-woman-office_1303-16020.jpg?_wi=1",
         },
         {
           name: "Charlie White",
@@ -101,7 +101,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/green-business-meeting-working-room-office-building-with-bookshelf_105762-1790.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/green-business-meeting-working-room-office-building-with-bookshelf_105762-1790.jpg?_wi=1"
       imageAlt="AI software development dashboard"
       mediaAnimation="slide-up"
       avatars={[
@@ -211,7 +211,7 @@ export default function LandingPage() {
             text: "Get Started",
             href: "#contact",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/green-business-meeting-working-room-office-building-with-bookshelf_105762-1790.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/green-business-meeting-working-room-office-building-with-bookshelf_105762-1790.jpg?_wi=2",
           imageAlt: "software dashboard interface",
         },
         {
@@ -250,7 +250,7 @@ export default function LandingPage() {
           quote: "Finally, development expertise that understands the midmarket.",
           tag: "ERP",
           avatarSrc: "http://img.b2bpic.net/free-photo/smiling-business-woman-looking-up-copy-space_1262-3088.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-using-her-digital-tablet-with-businesspeople-blurred-background_1098-649.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-using-her-digital-tablet-with-businesspeople-blurred-background_1098-649.jpg?_wi=1",
           imageAlt: "business handshake close up",
         },
         {
@@ -261,7 +261,7 @@ export default function LandingPage() {
           quote: "Their automation tools saved us countless hours on billing.",
           tag: "Finance",
           avatarSrc: "http://img.b2bpic.net/free-photo/elder-business-woman-working-smartphone-laptop_23-2148661238.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-business-woman-looking-up-copy-space_1262-3088.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-business-woman-looking-up-copy-space_1262-3088.jpg?_wi=2",
           imageAlt: "portrait midmarket business leader",
         },
         {
@@ -272,7 +272,7 @@ export default function LandingPage() {
           quote: "Local accountability made all the difference in deployment.",
           tag: "Leadership",
           avatarSrc: "http://img.b2bpic.net/free-photo/futuristic-time-machine_23-2151599426.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/elder-business-woman-working-smartphone-laptop_23-2148661238.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/elder-business-woman-working-smartphone-laptop_23-2148661238.jpg?_wi=2",
           imageAlt: "portrait midmarket finance lead",
         },
         {
@@ -283,7 +283,7 @@ export default function LandingPage() {
           quote: "Reliable, high-quality code. Exactly what we needed.",
           tag: "Ops",
           avatarSrc: "http://img.b2bpic.net/free-photo/executive-business-woman-office_1303-16020.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/futuristic-time-machine_23-2151599426.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/futuristic-time-machine_23-2151599426.jpg?_wi=2",
           imageAlt: "portrait midmarket c-suite executive",
         },
         {
@@ -294,7 +294,7 @@ export default function LandingPage() {
           quote: "Responsive and technically elite service.",
           tag: "Tech",
           avatarSrc: "http://img.b2bpic.net/free-photo/portrait-lawyer-woman_23-2148138128.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/executive-business-woman-office_1303-16020.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/executive-business-woman-office_1303-16020.jpg?_wi=2",
           imageAlt: "professional operations director",
         },
       ]}
@@ -324,7 +324,7 @@ export default function LandingPage() {
         name: "msg",
         placeholder: "Tell us about your project",
       }}
-      imageSrc="http://img.b2bpic.net/free-photo/businesswoman-using-her-digital-tablet-with-businesspeople-blurred-background_1098-649.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/businesswoman-using-her-digital-tablet-with-businesspeople-blurred-background_1098-649.jpg?_wi=2"
     />
   </div>
 
